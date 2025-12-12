@@ -1,0 +1,5 @@
+1. Tokenized the sentence.
+2. Recognized 'Barack Obama' as a person.
+3. Recognized 'United States' as a location.
+4. Calculated start and end positions for each entity.
+5. Prepared JSON output.

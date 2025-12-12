@@ -1,0 +1,12 @@
+services:
+  api:
+    build:
+      context: ./api
+    env_file:
+      - .env
+    volumes:
+      - ./api/src/:/app/
+    command: ["tail", "-f", "/dev/null"]
+    ports:
+      - "8000:8000"
+      - "5678:5678"
